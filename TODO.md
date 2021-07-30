@@ -1,4 +1,4 @@
-Welcome to the ArtifactCabinet wiki!
+```
 {
   "url": "https://api.github.com/repos/ArtifactCabinet/workbench-scheme/issues/2",
   "title": "https://github.com/racket/racket/blob/master/racket/collects/racket/stream.rkt"
@@ -59,3 +59,4 @@ Welcome to the ArtifactCabinet wiki!
   "url": "https://api.github.com/repos/ArtifactCabinet/workbench-scheme/issues/1",
   "title": "Additional materials"
 }
+```
